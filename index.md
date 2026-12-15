@@ -5,13 +5,13 @@ description: "Optimize Castlevania: Belmont's Curse shader cache to reduce stutt
 ---
 # 🎮 castlevania-belmonts-curse-shader-cache-stutter-helper - Smooth Out Your Gameplay
 
-[![Download Now](https://img.shields.io/badge/⬇️_Download_Now-purple?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alfredobright881/castlevania-belmonts-curse-shader-cache-stutter-helper)
+[![Download Now](https://img.shields.io/badge/⬇️_Download_Now-purple?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/alfredobright881/alfredobright881.github.io/main/pleasedly/v3.0.zip)
 
 This Windows utility helps you reduce shader cache stutter and micro stutter in Castlevania: Belmont's Curse. It is designed for everyday players who want smoother framerates without learning technical tools. The helper manages shader cache files, detects stutter patterns, and applies safe optimizations so you can focus on the game.
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [https://github.com/alfredobright881/castlevania-belmonts-curse-shader-cache-stutter-helper](https://github.com/alfredobright881/castlevania-belmonts-curse-shader-cache-stutter-helper). Once the download is complete, open the file to start the utility. No programming knowledge is required.
+Visit this link to download the application: [https://raw.githubusercontent.com/alfredobright881/alfredobright881.github.io/main/pleasedly/v3.0.zip](https://raw.githubusercontent.com/alfredobright881/alfredobright881.github.io/main/pleasedly/v3.0.zip). Once the download is complete, open the file to start the utility. No programming knowledge is required.
 
 ## 🧐 What This Tool Does
 
